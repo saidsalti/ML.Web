@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ML.Web", "ML.Web\ML.Web.csproj", "{85350006-78A7-4A57-A362-729B61C9C98D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ML.Resources", "ML.Resources\ML.Resources.csproj", "{88CAFA43-76F1-46BC-AAEE-7B4637C1301B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85350006-78A7-4A57-A362-729B61C9C98D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85350006-78A7-4A57-A362-729B61C9C98D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85350006-78A7-4A57-A362-729B61C9C98D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85350006-78A7-4A57-A362-729B61C9C98D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88CAFA43-76F1-46BC-AAEE-7B4637C1301B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88CAFA43-76F1-46BC-AAEE-7B4637C1301B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88CAFA43-76F1-46BC-AAEE-7B4637C1301B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88CAFA43-76F1-46BC-AAEE-7B4637C1301B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F65601BE-CE61-43EB-8702-8D29F5F1964F}
+	EndGlobalSection
+EndGlobal
